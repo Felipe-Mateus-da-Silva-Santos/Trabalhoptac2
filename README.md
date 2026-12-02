@@ -77,10 +77,10 @@ usada na interface está em `src/lib/checkAvailability.js`.
 
 | Tela | Imagem |
 |------|--------|
-| Catálogo no desktop | ![Desktop](capturas/desktop.png) |
-| Catálogo no celular | ![Celular](capturas/celular.png) |
-| Tema escuro | ![Escuro](capturas/tema-escuro.png) |
-| Empréstimos e contador | ![Empréstimos](capturas/emprestimos.png) |
-| Formulário com erro | ![Erro](capturas/formulario-erro.png) |
-| Formulário com sucesso | ![Sucesso](capturas/formulario-sucesso.png) |
-| Painel de atividade | ![Atividade](capturas/atividade.png) |
+| Catálogo no desktop | ![Desktop](Trabalho_ptac2/biblioteca/capturas/desktop.png) |
+| Catálogo no celular | ![Celular](Trabalho_ptac2/biblioteca/capturas/celular.png) |
+| Tema escuro | ![Escuro](Trabalho_ptac2/biblioteca/capturas/tema-escuro.png) |
+| Empréstimos e contador | ![Empréstimos](Trabalho_ptac2/biblioteca/capturas/emprestimos.png) |
+| Formulário com erro | ![Erro](Trabalho_ptac2/biblioteca/capturas/formulario-erro.png) |
+| Formulário com sucesso | ![Sucesso](Trabalho_ptac2/biblioteca/capturas/formulario-sucesso.png) |
+| Painel de atividade | ![Atividade](Trabalho_ptac2/biblioteca/capturas/atividade.png) |
