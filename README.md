@@ -73,13 +73,17 @@ antes de `macrotask`, apesar de o `setTimeout` ter sido registrado antes do
 A demonstração está em `src/lib/ordemDeExecucao.js` e a simulação de consulta
 usada na interface está em `src/lib/checkAvailability.js`.
 
-## Capturas de tela
 
-| Tela | Imagem |
-|------|--------|
-| Catálogo no desktop | ![Desktop](Trabalho_ptac2/biblioteca/capturas/desktop.png) |
-| Catálogo no celular | ![Celular](Trabalho_ptac2/biblioteca/capturas/celular.png) |
-| Tema escuro | ![Escuro](Trabalho_ptac2/biblioteca/capturas/tema-escuro.png) |
+| Tela | Captura |
+| :--- | :--- |
+| Catálogo no desktop | ![Desktop](./biblioteca/capturas/desktop.png) |
+| Catálogo no celular | ![Celular](./biblioteca/capturas/celular.png) |
+| Tema escuro | ![Escuro](./biblioteca/capturas/tema-escuro.png) |
+| Empréstimos e contador | ![Empréstimos](./biblioteca/capturas/emprestimos.png) |
+| Formulário com erro | ![Erro](./biblioteca/capturas/formulario-erro.png) |
+| Formulário com sucesso | ![Sucesso](./biblioteca/capturas/formulario-sucesso.png) |
+| Painel de atividade | ![Atividade](./biblioteca/capturas/atividade.png) |
+
 | Empréstimos e contador | ![Empréstimos](Trabalho_ptac2/biblioteca/capturas/emprestimos.png) |
 | Formulário com erro | ![Erro](Trabalho_ptac2/biblioteca/capturas/formulario-erro.png) |
 | Formulário com sucesso | ![Sucesso](Trabalho_ptac2/biblioteca/capturas/formulario-sucesso.png) |
