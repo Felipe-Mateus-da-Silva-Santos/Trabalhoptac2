@@ -83,8 +83,3 @@ usada na interface está em `src/lib/checkAvailability.js`.
 | Formulário com erro | ![Erro](./biblioteca/capturas/formulario-erro.png) |
 | Formulário com sucesso | ![Sucesso](./biblioteca/capturas/formulario-sucesso.png) |
 | Painel de atividade | ![Atividade](./biblioteca/capturas/atividade.png) |
-
-| Empréstimos e contador | ![Empréstimos](Trabalho_ptac2/biblioteca/capturas/emprestimos.png) |
-| Formulário com erro | ![Erro](Trabalho_ptac2/biblioteca/capturas/formulario-erro.png) |
-| Formulário com sucesso | ![Sucesso](Trabalho_ptac2/biblioteca/capturas/formulario-sucesso.png) |
-| Painel de atividade | ![Atividade](Trabalho_ptac2/biblioteca/capturas/atividade.png) |
